@@ -3,6 +3,10 @@
 Aplikasi pengelolaan keuangan kas kelas mahasiswa berbasis mobile (**Flutter**) dan backend REST API (**Laravel + MySQL**) untuk menciptakan transparansi pencatatan iuran, pemasukan, pengeluaran, serta verifikasi pembayaran secara *real-time*.
 
 ---
+# FIGMA
+https://www.figma.com/design/XSR3iLN5XSwzzaCfTT8VN1/COCASH-UI-UX-Design?node-id=42-2&t=qTsVvObUaGdyN2Tz-1
+
+# LAPORAN
 
 ## Struktur Proyek
 - `frontend/` - Aplikasi mobile (Flutter)

@@ -7,6 +7,7 @@ Aplikasi pengelolaan keuangan kas kelas mahasiswa berbasis mobile (**Flutter**) 
 https://www.figma.com/design/XSR3iLN5XSwzzaCfTT8VN1/COCASH-UI-UX-Design?node-id=42-2&t=qTsVvObUaGdyN2Tz-1
 
 # LAPORAN
+https://docs.google.com/document/d/1I8MMuJ0LA2nzruZk97W77L8toHsJq1FllJLVjy0VoBc/edit?usp=sharing
 
 ## Struktur Proyek
 - `frontend/` - Aplikasi mobile (Flutter)
